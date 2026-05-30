@@ -1,0 +1,6 @@
+{
+  "name": "Website Audit & Improvement Report",
+  "description": "Comprehensive UI/UX, UX/A11y, screen-by-screen annotations, and copy optimization deck for the InAmigos Foundation NGO website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
